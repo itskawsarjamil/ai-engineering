@@ -1,0 +1,26 @@
+create a new venv
+	python -m venv venv
+
+activate venv
+	venv\scripts\Activate
+
+create the requirements.txt
+
+install packages from requirements.txt
+	pip install -r requirements.txt
+
+uv init --python 3.13
+
+uv add langchain langchain-openai python-dotenv
+
+uv run python --version
+uv run python 01_fundamentals/hello_langchain.py
+
+uv pip freeze > requirements.txt
+
+uv sync
+
+uv tree->This displays your dependency tree, including which packages depend on other packages.
+
+Then run:
+uv lock --check->This checks whether your lockfile is up to date with your project configuration.
