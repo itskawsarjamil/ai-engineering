@@ -24,3 +24,16 @@ uv tree->This displays your dependency tree, including which packages depend on 
 
 Then run:
 uv lock --check->This checks whether your lockfile is up to date with your project configuration.
+
+
+ollama run qwen2.5-coder:1.5b
+
+ollama list
+
+
+http://localhost:11434
+
+
+ollama stop qwen2.5-coder:1.5b
+
+ollama ps

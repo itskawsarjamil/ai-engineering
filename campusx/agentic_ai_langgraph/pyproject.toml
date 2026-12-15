@@ -1,0 +1,42 @@
+[project]
+name = "agentic-ai-langgraph"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Kawsar Jamil", email = "Kawsarjamil726@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "chromadb>=1.5.9",
+    "ddgs>=9.16.1",
+    "duckduckgo-search>=8.1.1",
+    "faiss-cpu>=1.16.1",
+    "grandalf>=0.8",
+    "ipykernel>=7.4.0",
+    "langchain>=1.7.0",
+    "langchain-community>=0.4.2",
+    "langchain-core>=1.9.5",
+    "langchain-google-genai>=4.6.0",
+    "langchain-groq>=1.2.1",
+    "langchain-mcp-adapters>=0.3.1",
+    "langchain-text-splitters>=1.2.0",
+    "langgraph>=1.3.3",
+    "langgraph-checkpoint-sqlite>=3.2.0",
+    "langgraph-cli[inmem]>=0.5.1",
+    "pydantic>=2.14.4",
+    "pypdf>=7.4.0",
+    "python-dotenv>=1.2.4",
+    "scikit-learn>=1.10.0",
+    "streamlit>=1.68.0",
+    "tavily-python>=0.8.5",
+    "torch>=2.15.0",
+    "transformers>=5.27.1",
+]
+
+[project.scripts]
+agentic-ai-langgraph = "agentic_ai_langgraph:main"
+
+[build-system]
+requires = ["uv_build>=0.13.14,<0.14.0"]
+build-backend = "uv_build"
