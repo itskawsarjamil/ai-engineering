@@ -1,4 +1,4 @@
-from langchain.text_splitter import RecursiveCharacterTextSplitter,Language
+from langchain_text_splitters import Language, RecursiveCharacterTextSplitter
 
 text = """
 class Student:

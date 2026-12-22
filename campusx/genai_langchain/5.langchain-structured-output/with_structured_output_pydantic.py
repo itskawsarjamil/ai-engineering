@@ -44,6 +44,6 @@ Review by Nitish Singh
 """)
 
 if isinstance(result, dict):
-    print("abc", result.get("name"))
+    print(result.get("name"))
 else:
     print(result)

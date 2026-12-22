@@ -30,3 +30,9 @@ Thumbs.db
 # Local data and generated files
 data/
 *.log
+
+# ChromaDB local persistence directories
+my_chroma_db/
+
+# Chroma SQLite database files (if stored in root or custom folders)
+*.sqlite3

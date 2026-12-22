@@ -1,12 +1,13 @@
-from langchain_experimental.text_splitter import SemanticChunker
-from langchain_openai.embeddings import OpenAIEmbeddings
 from dotenv import load_dotenv
+from langchain_experimental.text_splitter import SemanticChunker
+from langchain_google_genai import GoogleGenerativeAIEmbeddings
 
 load_dotenv()
-
+embedding = GoogleGenerativeAIEmbeddings(model="gemini-embedding-001")
 text_splitter = SemanticChunker(
-    OpenAIEmbeddings(), breakpoint_threshold_type="standard_deviation",
-    breakpoint_threshold_amount=3
+    embedding,
+    breakpoint_threshold_type="standard_deviation",
+    breakpoint_threshold_amount=1,
 )
 
 sample = """
@@ -19,5 +20,3 @@ Terrorism is a big danger to peace and safety. It causes harm to people and crea
 docs = text_splitter.create_documents([sample])
 print(len(docs))
 print(docs)
-
-

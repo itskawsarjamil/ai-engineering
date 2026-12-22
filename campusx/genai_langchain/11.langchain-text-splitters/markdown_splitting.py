@@ -1,4 +1,4 @@
-from langchain.text_splitter import RecursiveCharacterTextSplitter,Language
+from langchain_text_splitters import Language, RecursiveCharacterTextSplitter
 
 text = """
 # Project Name: Smart Student Tracker
@@ -22,7 +22,7 @@ A simple Python-based project to manage and track student data, including their 
 
 ## Getting Started
 
-1. Clone the repo  
+1. Clone the repo
    ```bash
    git clone https://github.com/your-username/student-tracker.git
 

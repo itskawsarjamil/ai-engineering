@@ -1,4 +1,5 @@
 # from langchain_openai import ChatOpenAI
+from PIL.ImageFile import Parser
 from dotenv import load_dotenv
 from langchain_core.output_parsers import StrOutputParser
 from langchain_core.prompts import PromptTemplate
@@ -21,15 +22,7 @@ template2 = PromptTemplate(
 
 parser = StrOutputParser()
 
-chain = (
-    template1
-    | model
-    | parser
-    | RunnableLambda(lambda text: {"text": text})
-    | template2
-    | model
-    | parser
-)
+chain = template1 | model | parser | template2 | model | parser
 
 result = chain.invoke({"topic": "black hole"})
 

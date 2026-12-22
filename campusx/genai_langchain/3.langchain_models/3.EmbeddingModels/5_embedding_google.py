@@ -1,6 +1,6 @@
+import numpy as np
 from dotenv import load_dotenv
 from langchain_google_genai import GoogleGenerativeAIEmbeddings
-import numpy as np
 from sklearn.metrics.pairwise import cosine_similarity
 
 load_dotenv()
